@@ -1,22 +1,22 @@
 {
   "total_pixels": 264,
-  "good_quality_pixels": 192,
-  "mean_chlorophyll": 2.688549219358507,
-  "median_chlorophyll": 1.9203290800143404,
-  "std_chlorophyll": 2.194789227012531,
-  "min_chlorophyll": 0.3,
-  "max_chlorophyll": 10.82138518198445,
-  "mean_sst": 20.01434833506313,
+  "good_quality_pixels": 180,
+  "mean_chlorophyll": 2.4423086177579227,
+  "median_chlorophyll": 1.7344681072257915,
+  "std_chlorophyll": 2.2005132150377684,
+  "min_chlorophyll": 0.2,
+  "max_chlorophyll": 14.080704900041445,
+  "mean_sst": 20.185690484353117,
   "sst_range": [
-    12.03593473693894,
-    27.935049136880238
+    12.087650055262849,
+    27.6323621174377
   ],
-  "bloom_count": 2,
-  "bloom_percentage": 1.0416666666666665,
+  "bloom_count": 4,
+  "bloom_percentage": 2.2222222222222223,
   "bloom_locations": [
     {
       "region": "Gulf of Mexico",
-      "bloom_pixels": 1
+      "bloom_pixels": 3
     },
     {
       "region": "Pacific Coast",
@@ -24,40 +24,40 @@
     }
   ],
   "productivity_distribution": {
-    "high": 135,
-    "medium": 57
+    "high": 126,
+    "medium": 54
   },
   "regional_stats": {
     "Pacific Coast": {
-      "mean_chlorophyll": 3.62258423103692,
-      "mean_sst": 14.854106186861847,
-      "pixel_count": 68,
+      "mean_chlorophyll": 3.3803649668795717,
+      "mean_sst": 14.421408914497034,
+      "pixel_count": 56,
       "bloom_pixels": 1
     },
     "Gulf of Mexico": {
-      "mean_chlorophyll": 3.0862494704254972,
-      "mean_sst": 25.14275344954122,
-      "pixel_count": 67,
-      "bloom_pixels": 1
+      "mean_chlorophyll": 2.712333224475601,
+      "mean_sst": 24.79027235418597,
+      "pixel_count": 70,
+      "bloom_pixels": 3
     },
     "Atlantic Coast": {
-      "mean_chlorophyll": 1.1067896120669205,
-      "mean_sst": 20.14230137730269,
-      "pixel_count": 57,
+      "mean_chlorophyll": 1.1194775432940387,
+      "mean_sst": 20.19456154034647,
+      "pixel_count": 54,
       "bloom_pixels": 0
     }
   },
   "ocean_health_status": "NORMAL - Moderate productivity",
   "spatial_extent": {
     "lon_range": [
-      -127.82763566119837,
-      -70.04985416316347
+      -127.756630934378,
+      -70.02894939148457
     ],
     "lat_range": [
-      25.08974445092658,
-      47.37154545090391
+      25.081536243680013,
+      47.32933091087581
     ]
   },
-  "summary": "NORMAL: Chl-a 2.69 mg/m\u00b3, 2 bloom pixels detected",
-  "analysis_date": "2026-11-29 11:14:39"
+  "summary": "NORMAL: Chl-a 2.44 mg/m\u00b3, 4 bloom pixels detected",
+  "analysis_date": "2026-11-29 21:58:31"
 }
