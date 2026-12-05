@@ -1,0 +1,63 @@
+{
+  "total_pixels": 264,
+  "good_quality_pixels": 187,
+  "mean_chlorophyll": 2.480519095863293,
+  "median_chlorophyll": 1.9559263456334748,
+  "std_chlorophyll": 2.1972848674541297,
+  "min_chlorophyll": 0.24297226995865115,
+  "max_chlorophyll": 13.757020158121184,
+  "mean_sst": 20.332736209289237,
+  "sst_range": [
+    12.165085185964621,
+    27.895440466944194
+  ],
+  "bloom_count": 4,
+  "bloom_percentage": 2.13903743315508,
+  "bloom_locations": [
+    {
+      "region": "Gulf of Mexico",
+      "bloom_pixels": 1
+    },
+    {
+      "region": "Pacific Coast",
+      "bloom_pixels": 3
+    }
+  ],
+  "productivity_distribution": {
+    "high": 138,
+    "medium": 49
+  },
+  "regional_stats": {
+    "Pacific Coast": {
+      "mean_chlorophyll": 3.439713205653444,
+      "mean_sst": 14.946911032277722,
+      "pixel_count": 64,
+      "bloom_pixels": 3
+    },
+    "Gulf of Mexico": {
+      "mean_chlorophyll": 2.4978504193640387,
+      "mean_sst": 25.22646731179968,
+      "pixel_count": 74,
+      "bloom_pixels": 1
+    },
+    "Atlantic Coast": {
+      "mean_chlorophyll": 1.2015203006464592,
+      "mean_sst": 19.97675069383952,
+      "pixel_count": 49,
+      "bloom_pixels": 0
+    }
+  },
+  "ocean_health_status": "NORMAL - Moderate productivity",
+  "spatial_extent": {
+    "lon_range": [
+      -127.92106174824953,
+      -70.00966128154384
+    ],
+    "lat_range": [
+      25.02937130096369,
+      47.41362757782343
+    ]
+  },
+  "summary": "NORMAL: Chl-a 2.48 mg/m\u00b3, 4 bloom pixels detected",
+  "analysis_date": "2026-12-05 03:59:07"
+}
