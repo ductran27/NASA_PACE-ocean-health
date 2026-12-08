@@ -1,63 +1,63 @@
 {
   "total_pixels": 264,
-  "good_quality_pixels": 190,
-  "mean_chlorophyll": 2.8342092245910053,
-  "median_chlorophyll": 2.112992373651742,
-  "std_chlorophyll": 2.466868006793135,
+  "good_quality_pixels": 176,
+  "mean_chlorophyll": 2.486748411588479,
+  "median_chlorophyll": 1.8479154697689786,
+  "std_chlorophyll": 2.294707771485133,
   "min_chlorophyll": 0.2,
-  "max_chlorophyll": 15.0,
-  "mean_sst": 19.902191432479725,
+  "max_chlorophyll": 12.0,
+  "mean_sst": 20.193425950848177,
   "sst_range": [
-    12.041340322273397,
-    27.90329504953118
+    12.0191138291465,
+    27.915311878212698
   ],
   "bloom_count": 4,
-  "bloom_percentage": 2.1052631578947367,
+  "bloom_percentage": 2.272727272727273,
   "bloom_locations": [
     {
       "region": "Gulf of Mexico",
-      "bloom_pixels": 3
+      "bloom_pixels": 1
     },
     {
       "region": "Pacific Coast",
-      "bloom_pixels": 1
+      "bloom_pixels": 3
     }
   ],
   "productivity_distribution": {
-    "high": 130,
-    "medium": 60
+    "high": 124,
+    "medium": 52
   },
   "regional_stats": {
     "Pacific Coast": {
-      "mean_chlorophyll": 4.066407120090195,
-      "mean_sst": 15.163301859537494,
-      "pixel_count": 65,
-      "bloom_pixels": 1
-    },
-    "Gulf of Mexico": {
-      "mean_chlorophyll": 3.015371159953332,
-      "mean_sst": 24.816302536997526,
-      "pixel_count": 65,
+      "mean_chlorophyll": 3.561418220635034,
+      "mean_sst": 14.881309288971416,
+      "pixel_count": 57,
       "bloom_pixels": 3
     },
+    "Gulf of Mexico": {
+      "mean_chlorophyll": 2.6491570265521935,
+      "mean_sst": 24.820741110035694,
+      "pixel_count": 67,
+      "bloom_pixels": 1
+    },
     "Atlantic Coast": {
-      "mean_chlorophyll": 1.3030694078243634,
-      "mean_sst": 19.71236810660617,
-      "pixel_count": 60,
+      "mean_chlorophyll": 1.0994877131611225,
+      "mean_sst": 20.05420545202918,
+      "pixel_count": 52,
       "bloom_pixels": 0
     }
   },
   "ocean_health_status": "NORMAL - Moderate productivity",
   "spatial_extent": {
     "lon_range": [
-      -127.92113139974873,
-      -70.02818650462281
+      -127.85050561710005,
+      -70.06246616663536
     ],
     "lat_range": [
-      25.05765494488039,
-      47.47606778076408
+      25.100944957506496,
+      47.186663260380094
     ]
   },
-  "summary": "NORMAL: Chl-a 2.83 mg/m\u00b3, 4 bloom pixels detected",
-  "analysis_date": "2026-12-08 07:58:09"
+  "summary": "NORMAL: Chl-a 2.49 mg/m\u00b3, 4 bloom pixels detected",
+  "analysis_date": "2026-12-08 10:31:50"
 }
