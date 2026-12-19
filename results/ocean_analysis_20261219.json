@@ -1,18 +1,18 @@
 {
   "total_pixels": 264,
-  "good_quality_pixels": 179,
-  "mean_chlorophyll": 2.4560145685325683,
-  "median_chlorophyll": 1.9133777090336213,
-  "std_chlorophyll": 1.892645299182833,
+  "good_quality_pixels": 193,
+  "mean_chlorophyll": 2.259077496830881,
+  "median_chlorophyll": 1.863115638767234,
+  "std_chlorophyll": 1.6874087606666046,
   "min_chlorophyll": 0.2,
-  "max_chlorophyll": 10.361485254801512,
-  "mean_sst": 20.43593138672026,
+  "max_chlorophyll": 10.411715634190932,
+  "mean_sst": 20.39471776164289,
   "sst_range": [
-    12.25109840827414,
-    27.911942068170237
+    12.097026929121707,
+    27.921251196303952
   ],
   "bloom_count": 1,
-  "bloom_percentage": 0.5586592178770949,
+  "bloom_percentage": 0.5181347150259068,
   "bloom_locations": [
     {
       "region": "Pacific Coast",
@@ -20,40 +20,40 @@
     }
   ],
   "productivity_distribution": {
-    "high": 123,
-    "medium": 56
+    "high": 128,
+    "medium": 65
   },
   "regional_stats": {
     "Pacific Coast": {
-      "mean_chlorophyll": 3.500576162145399,
-      "mean_sst": 15.111704979672393,
-      "pixel_count": 56,
+      "mean_chlorophyll": 3.234033039530795,
+      "mean_sst": 14.88924705162084,
+      "pixel_count": 61,
       "bloom_pixels": 1
     },
     "Gulf of Mexico": {
-      "mean_chlorophyll": 2.5452807450909303,
-      "mean_sst": 25.05578222723895,
+      "mean_chlorophyll": 2.463888363539555,
+      "mean_sst": 25.16085122295024,
       "pixel_count": 67,
       "bloom_pixels": 0
     },
     "Atlantic Coast": {
-      "mean_chlorophyll": 1.304652370823127,
-      "mean_sst": 20.232836252433263,
-      "pixel_count": 56,
+      "mean_chlorophyll": 1.133006478766637,
+      "mean_sst": 20.648606552469865,
+      "pixel_count": 65,
       "bloom_pixels": 0
     }
   },
   "ocean_health_status": "NORMAL - Moderate productivity",
   "spatial_extent": {
     "lon_range": [
-      -127.94467342603085,
-      -70.01224798869941
+      -127.98506164976101,
+      -70.02979568206642
     ],
     "lat_range": [
-      25.054424892709143,
-      47.17071233239516
+      25.151133972457266,
+      47.33667366824935
     ]
   },
-  "summary": "NORMAL: Chl-a 2.46 mg/m\u00b3, 1 bloom pixels detected",
-  "analysis_date": "2026-12-19 01:47:36"
+  "summary": "NORMAL: Chl-a 2.26 mg/m\u00b3, 1 bloom pixels detected",
+  "analysis_date": "2026-12-19 04:39:38"
 }
