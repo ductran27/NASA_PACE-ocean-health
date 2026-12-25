@@ -1,63 +1,63 @@
 {
   "total_pixels": 264,
-  "good_quality_pixels": 182,
-  "mean_chlorophyll": 2.329261956409072,
-  "median_chlorophyll": 1.719488555879574,
-  "std_chlorophyll": 2.099900030286536,
+  "good_quality_pixels": 194,
+  "mean_chlorophyll": 2.6044469765626963,
+  "median_chlorophyll": 1.9535035547582698,
+  "std_chlorophyll": 2.3706725923619856,
   "min_chlorophyll": 0.2,
   "max_chlorophyll": 15.0,
-  "mean_sst": 20.200923260988723,
+  "mean_sst": 20.088441334072687,
   "sst_range": [
-    12.009950783358395,
-    27.980033029301506
+    12.112487196975419,
+    27.98683740113807
   ],
-  "bloom_count": 2,
-  "bloom_percentage": 1.098901098901099,
+  "bloom_count": 4,
+  "bloom_percentage": 2.0618556701030926,
   "bloom_locations": [
     {
       "region": "Gulf of Mexico",
-      "bloom_pixels": 1
+      "bloom_pixels": 2
     },
     {
       "region": "Pacific Coast",
-      "bloom_pixels": 1
+      "bloom_pixels": 2
     }
   ],
   "productivity_distribution": {
-    "high": 123,
-    "medium": 59
+    "high": 132,
+    "medium": 62
   },
   "regional_stats": {
     "Pacific Coast": {
-      "mean_chlorophyll": 3.4906361180596077,
-      "mean_sst": 14.906628405372324,
-      "pixel_count": 58,
-      "bloom_pixels": 1
+      "mean_chlorophyll": 3.842262963879076,
+      "mean_sst": 15.123482627384483,
+      "pixel_count": 65,
+      "bloom_pixels": 2
     },
     "Gulf of Mexico": {
-      "mean_chlorophyll": 2.3902298376033895,
-      "mean_sst": 24.948972700557576,
-      "pixel_count": 65,
-      "bloom_pixels": 1
+      "mean_chlorophyll": 2.6493500051328542,
+      "mean_sst": 25.085843919925697,
+      "pixel_count": 67,
+      "bloom_pixels": 2
     },
     "Atlantic Coast": {
-      "mean_chlorophyll": 1.1204040978775187,
-      "mean_sst": 20.17458238054424,
-      "pixel_count": 59,
+      "mean_chlorophyll": 1.2582124267277723,
+      "mean_sst": 19.89322105475949,
+      "pixel_count": 62,
       "bloom_pixels": 0
     }
   },
   "ocean_health_status": "NORMAL - Moderate productivity",
   "spatial_extent": {
     "lon_range": [
-      -127.94720806405581,
-      -70.19219606450211
+      -127.94426154763362,
+      -70.1552023206125
     ],
     "lat_range": [
-      25.04549219516485,
-      47.2972182213721
+      25.028071907229272,
+      46.98353324121656
     ]
   },
-  "summary": "NORMAL: Chl-a 2.33 mg/m\u00b3, 2 bloom pixels detected",
-  "analysis_date": "2026-12-25 17:26:52"
+  "summary": "NORMAL: Chl-a 2.60 mg/m\u00b3, 4 bloom pixels detected",
+  "analysis_date": "2026-12-25 23:15:22"
 }
