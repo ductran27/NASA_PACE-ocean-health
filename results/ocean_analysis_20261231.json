@@ -1,63 +1,63 @@
 {
   "total_pixels": 264,
-  "good_quality_pixels": 189,
-  "mean_chlorophyll": 2.820805095789101,
-  "median_chlorophyll": 2.094535032163839,
-  "std_chlorophyll": 2.6099483865601107,
-  "min_chlorophyll": 0.2,
-  "max_chlorophyll": 15.0,
-  "mean_sst": 19.869839017525962,
+  "good_quality_pixels": 196,
+  "mean_chlorophyll": 2.5501164998995796,
+  "median_chlorophyll": 1.8682894548191755,
+  "std_chlorophyll": 2.2291465149810663,
+  "min_chlorophyll": 0.2968370745891958,
+  "max_chlorophyll": 13.113514779650357,
+  "mean_sst": 20.20797427699984,
   "sst_range": [
-    12.007729381656494,
-    27.967234900613388
+    12.525232620364878,
+    27.927668479952324
   ],
-  "bloom_count": 4,
-  "bloom_percentage": 2.1164021164021163,
+  "bloom_count": 3,
+  "bloom_percentage": 1.530612244897959,
   "bloom_locations": [
     {
       "region": "Gulf of Mexico",
-      "bloom_pixels": 3
+      "bloom_pixels": 1
     },
     {
       "region": "Pacific Coast",
-      "bloom_pixels": 1
+      "bloom_pixels": 2
     }
   ],
   "productivity_distribution": {
-    "high": 128,
-    "medium": 61
+    "high": 138,
+    "medium": 58
   },
   "regional_stats": {
     "Pacific Coast": {
-      "mean_chlorophyll": 3.946061681053473,
-      "mean_sst": 15.0780167633656,
-      "pixel_count": 66,
-      "bloom_pixels": 1
+      "mean_chlorophyll": 3.7955247352738315,
+      "mean_sst": 15.402416972752299,
+      "pixel_count": 68,
+      "bloom_pixels": 2
     },
     "Gulf of Mexico": {
-      "mean_chlorophyll": 3.152064248039136,
-      "mean_sst": 24.970250681116976,
-      "pixel_count": 62,
-      "bloom_pixels": 3
+      "mean_chlorophyll": 2.5968804809826915,
+      "mean_sst": 25.0556226145255,
+      "pixel_count": 70,
+      "bloom_pixels": 1
     },
     "Atlantic Coast": {
-      "mean_chlorophyll": 1.2666247340358092,
-      "mean_sst": 19.87040861804959,
-      "pixel_count": 61,
+      "mean_chlorophyll": 1.0335434191880797,
+      "mean_sst": 19.991465881517698,
+      "pixel_count": 58,
       "bloom_pixels": 0
     }
   },
   "ocean_health_status": "NORMAL - Moderate productivity",
   "spatial_extent": {
     "lon_range": [
-      -127.99108605899595,
-      -70.26206329891436
+      -127.95460621036156,
+      -70.12444927400583
     ],
     "lat_range": [
-      25.004719607985447,
-      47.2645022273229
+      25.146796570939586,
+      47.49019249128386
     ]
   },
-  "summary": "NORMAL: Chl-a 2.82 mg/m\u00b3, 4 bloom pixels detected",
-  "analysis_date": "2026-12-31 14:10:16"
+  "summary": "NORMAL: Chl-a 2.55 mg/m\u00b3, 3 bloom pixels detected",
+  "analysis_date": "2026-12-31 22:32:49"
 }
